@@ -41,6 +41,18 @@
 
 //6
 using Exzam_3;
+// var cat1 = new Cat("Moshon");
+// cat1.Greets();
+
+// var dog1 = new Dog("Rex");
+// dog1.Greets();
+// dog1.Greets(anather : dog1);
+
+// var bigDog1 = new BigDog("Pitbul");
+
+// bigDog1.Greets();
+// bigDog1.Greets(anather: dog1);
+// bigDog1.Greets(anather: bigDog1);
 
 
 
